@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }}</title>
+    {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
+    <link rel="shortcut icon" href="{{ '/images/favicon/favicon.ico' | relative_url }}" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="{{ '/stylesheet.css' | relative_url }}">
+    <link rel="stylesheet" type="text/css" href="{{ '/blogs/blog.css' | relative_url }}">
+    <!-- KaTeX: draws the $$...$$ equations in posts. Delete this line and the two scripts at the bottom if you never use math. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" crossorigin="anonymous">
+  </head>
+
+  <body>
+    <div class="blog-page">
+      <p class="blog-nav">
+        <a href="{{ '/' | relative_url }}">&larr; Home</a>
+        <a href="{{ '/#blogs' | relative_url }}">All posts</a>
+      </p>
+      <h1 class="blog-title">{{ page.title }}</h1>
+      {% if page.date %}<p class="blog-date">{{ page.date | date: "%B %-d, %Y" }}</p>{% endif %}
+      <div class="blog-body">
+{{ content }}
+      </div>
+    </div>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+      onload="renderMathInElement(document.querySelector('.blog-body'))"></script>
+  </body>
+</html>
