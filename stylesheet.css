@@ -133,3 +133,7 @@ h2 {
 span.highlight {
   background-color: #ffffd0;
 }
+
+
+.blog-list { padding: 0 16px 8px; }
+.blog-entry { margin-bottom: 12px; }
