@@ -1,0 +1,129 @@
+/* Styles for blog posts (blogs/*.md, rendered with _layouts/blog.html).
+   Fonts and link colors come from ../stylesheet.css; everything else is here. */
+
+.blog-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.blog-nav {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 24px;
+}
+
+.blog-title {
+  margin: 0 0 6px;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 32px;
+  font-weight: normal;
+  text-align: center;
+}
+
+.blog-date {
+  margin: 0 0 28px;
+  text-align: center;
+}
+
+/* Post text */
+.blog-body p,
+.blog-body li,
+.blog-body td,
+.blog-body th {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.blog-body a {
+  font-size: inherit;
+}
+
+.blog-body p {
+  margin: 0 0 14px;
+}
+
+.blog-body h2 {
+  margin: 32px 0 12px;
+}
+
+.blog-body h3 {
+  margin: 24px 0 10px;
+  font-size: 18px;
+  font-weight: normal;
+}
+
+.blog-body ul,
+.blog-body ol {
+  margin: 0 0 14px;
+  padding-left: 24px;
+}
+
+.blog-body li {
+  margin-bottom: 4px;
+}
+
+.blog-body img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 16px auto;
+}
+
+.blog-body blockquote {
+  margin: 0 0 14px;
+  padding-left: 14px;
+  border-left: 3px solid #e4e4e0;
+}
+
+.blog-body table {
+  margin: 0 auto 16px;
+  border-collapse: collapse;
+}
+
+.blog-body th,
+.blog-body td {
+  padding: 4px 10px;
+  border-bottom: 1px solid #e4e4e0;
+}
+
+/* Code */
+.blog-body code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  padding: 1px 4px;
+  background: #f4f4f2;
+  border-radius: 3px;
+}
+
+.blog-body pre {
+  margin: 16px 0 20px;
+  padding: 12px 14px;
+  overflow-x: auto;
+  background: #f7f7f5;
+  border: 1px solid #e4e4e0;
+  border-radius: 4px;
+  line-height: 1.45;
+}
+
+.blog-body pre code {
+  padding: 0;
+  background: none;
+  white-space: pre;
+}
+
+/* Code colors: bold keywords, grey comments. */
+.blog-body .highlight .k,
+.blog-body .highlight .kd,
+.blog-body .highlight .kn,
+.blog-body .highlight .kc,
+.blog-body .highlight .ow {
+  font-weight: 700;
+}
+
+.blog-body .highlight .c,
+.blog-body .highlight .c1,
+.blog-body .highlight .cm,
+.blog-body .highlight .sd {
+  color: #666666;
+}
