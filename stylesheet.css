@@ -133,3 +133,37 @@ h2 {
 span.highlight {
   background-color: #ffffd0;
 }
+
+
+
+/* Technical Blogs list on the homepage */
+.blog-list {
+  margin-bottom: 20px;
+}
+
+.blog-row td {
+  padding: 14px 20px;
+  vertical-align: top;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.blog-row:last-child td {
+  border-bottom: none;
+}
+
+.blog-when {
+  width: 70px;
+  color: #888888;
+  white-space: nowrap;
+}
+
+.blog-row .papertitle {
+  font-size: 16px;
+}
+
+.blog-summary {
+  margin: 5px 0 0;
+  color: #555555;
+  line-height: 1.5;
+}
+
