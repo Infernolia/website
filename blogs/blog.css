@@ -1,0 +1,86 @@
+/* Styles for Markdown blog posts (blogs/*.md, rendered with _layouts/blog.html).
+   Builds on ../stylesheet.css and ../tex_to_html/paper.css. */
+
+.blog-body h2 {
+  margin: 34px 0 12px;
+}
+
+.blog-body h3 {
+  margin: 26px 0 10px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.blog-body ul,
+.blog-body ol {
+  margin: 0 0 14px;
+  padding-left: 22px;
+}
+
+.blog-body li {
+  margin-bottom: 4px;
+}
+
+.blog-body img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 16px auto;
+}
+
+.blog-body blockquote {
+  margin: 0 0 14px;
+  padding-left: 14px;
+  border-left: 3px solid var(--border, #e4e4e0);
+}
+
+.blog-body table {
+  margin: 0 auto 16px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.blog-body th,
+.blog-body td {
+  padding: 4px 10px;
+  border-bottom: 1px solid var(--border, #e4e4e0);
+}
+
+/* Fenced code blocks. Jekyll wraps them in .highlight, which stylesheet.css
+   otherwise paints yellow, so reset that background here. */
+.blog-body .highlight {
+  background: none;
+}
+
+.blog-body pre {
+  margin: 16px 0 20px;
+  padding: 12px 14px;
+  overflow-x: auto;
+  background: var(--bg-code, #f7f7f5);
+  border: 1px solid var(--border, #e4e4e0);
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.blog-body pre code {
+  background: none;
+  padding: 0;
+  white-space: pre;
+}
+
+/* Syntax colors follow the site's policy: bold keywords, muted comments. */
+.blog-body .highlight .k,
+.blog-body .highlight .kd,
+.blog-body .highlight .kn,
+.blog-body .highlight .kc,
+.blog-body .highlight .ow {
+  font-weight: 700;
+}
+
+.blog-body .highlight .c,
+.blog-body .highlight .c1,
+.blog-body .highlight .cm,
+.blog-body .highlight .sd {
+  color: var(--text-muted, #555555);
+}
