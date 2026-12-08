@@ -1,6 +1,0 @@
-# Every Markdown file in blogs/ is rendered with _layouts/blog.html.
-defaults:
-  - scope:
-      path: "blogs"
-    values:
-      layout: "blog"
