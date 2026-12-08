@@ -8,6 +8,13 @@ permalink: /blogs/
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Technical Blogs</title>
+    <!-- Link preview for LinkedIn, X, Slack etc. -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Technical Blogs">
+    <meta property="og:description" content="Short technical notes and explainers.">
+    <meta property="og:url" content="{{ '/blogs/' | absolute_url }}">
+    {% if site.preview_image %}<meta property="og:image" content="{{ site.preview_image | absolute_url }}">{% endif %}
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="shortcut icon" href="{{ '/images/favicon/favicon.ico' | relative_url }}" type="image/x-icon">
     <link rel="stylesheet" type="text/css" href="{{ '/stylesheet.css' | relative_url }}">
     <link rel="stylesheet" type="text/css" href="{{ '/blogs/blog.css' | relative_url }}">
@@ -19,6 +26,7 @@ permalink: /blogs/
         <a href="{{ '/' | relative_url }}">&larr; Home</a>
       </p>
       <h1 class="blog-title">Technical Blogs</h1>
+      <p class="blog-date">Short technical notes and explainers.</p>
 
       <!-- This list fills itself in: every .md file in blogs/ appears here, newest first,
            using the title, date and description at the top of each post. -->
