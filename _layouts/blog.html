@@ -16,7 +16,7 @@
     <div class="blog-page">
       <p class="blog-nav">
         <a href="{{ '/' | relative_url }}">&larr; Home</a>
-        <a href="{{ '/#blogs' | relative_url }}">All posts</a>
+        <a href="{{ '/blogs/' | relative_url }}">All posts</a>
       </p>
       <h1 class="blog-title">{{ page.title }}</h1>
       {% if page.date %}<p class="blog-date">{{ page.date | date: "%B %-d, %Y" }}</p>{% endif %}
