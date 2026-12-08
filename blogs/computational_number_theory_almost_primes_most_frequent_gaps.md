@@ -1,3 +1,9 @@
+---
+title: "On the Most Frequent Gaps Between Consecutive Semiprimes, P₂ Numbers and 3-Almost Primes Computational Evidence and Heuristic Models, with Exact Jumping Champions to 2 × 10¹¹, Sampled Transitions to 10¹⁸, and a Hardy–Littlewood-Type Formula for Semiprime Pair Correlations"
+date: 2026-12-08
+description: "For the primes, the most common gap between neighbours is expected to grow from 6 to 30 and later to 210, and this curiosity-driven exploration asks whether semiprimes, P₂ numbers and 3-almost primes do the same. In sample stretches sieved up to 10¹⁸, gap 6 overtakes gap 2 near 1.1 × 10¹⁷ for semiprimes and near 1.8 × 10¹⁷ for P₂. An exact count of every number up to 2 × 10¹¹ pins the 3-almost-prime switch from gap 1 to gap 2, counted from the start, at 97,451,329,774. Models built only on divisibility by small primes and prime-counting formulas place the first two switches within 10% of the counts and predict that gap 30 overtakes gap 6 for semiprimes near 10³⁴⁰, while a Hardy–Littlewood-type formula derived for the report matches semiprime pair counts to within 0.4%."
+---
+
 # On the Most Frequent Gaps Between Consecutive Semiprimes, P₂ Numbers and 3-Almost Primes
 
 **Computational Evidence and Heuristic Models, with Exact Jumping Champions to 2 × 10¹¹, Sampled Transitions to 10¹⁸, and a Hardy–Littlewood-Type Formula for Semiprime Pair Correlations**
