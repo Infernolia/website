@@ -1,0 +1,40 @@
+---
+layout: null
+permalink: /blogs/
+---
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Technical Blogs</title>
+    <link rel="shortcut icon" href="{{ '/images/favicon/favicon.ico' | relative_url }}" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="{{ '/stylesheet.css' | relative_url }}">
+    <link rel="stylesheet" type="text/css" href="{{ '/blogs/blog.css' | relative_url }}">
+  </head>
+
+  <body>
+    <div class="blog-page">
+      <p class="blog-nav">
+        <a href="{{ '/' | relative_url }}">&larr; Home</a>
+      </p>
+      <h1 class="blog-title">Technical Blogs</h1>
+      <p class="blog-date">Short technical notes and explainers.</p>
+
+      <!-- This list fills itself in: every .md file in blogs/ appears here, newest first,
+           using the title, date and description at the top of each post. -->
+      {% assign posts = site.pages | where_exp: "p", "p.dir == '/blogs/'" | where_exp: "p", "p.name contains '.md'" | sort: "date" | reverse %}
+      <table class="blog-list" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        {% for post in posts %}
+        <tr class="blog-row">
+          <td class="blog-when">{{ post.date | date: "%b %Y" }}</td>
+          <td>
+            <a href="{{ post.url | relative_url }}"><span class="papertitle">{{ post.title }}</span></a>
+            {% if post.description %}<p class="blog-summary">{{ post.description }}</p>{% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody></table>
+    </div>
+  </body>
+</html>
