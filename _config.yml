@@ -1,0 +1,16 @@
+# Jekyll settings. GitHub Pages runs Jekyll on this repo automatically.
+
+# Your site's address, with no slash at the end. Link previews (LinkedIn, X, Slack)
+# need it to build full links. Examples: "https://yourname.github.io" or "https://yourdomain.com"
+url: "https://yourname.github.io"
+
+# The picture shown when someone shares a link to your site, unless a post sets its own
+# with "image:" at the top of its .md file. Best size: 1200 x 627 pixels.
+preview_image: /images/preview.png
+
+# Every Markdown file in blogs/ is rendered with _layouts/blog.html.
+defaults:
+  - scope:
+      path: "blogs"
+    values:
+      layout: "blog"
